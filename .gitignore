@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.env.*.local
+.vscode/*
+vite-stdout.log
+vite-stderr.log
+*.log
+.DS_Store
